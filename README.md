@@ -5,7 +5,6 @@
 **Cybersecurity Researcher & Developer**
 Clean, lightweight, people-first digital experiences · Kerala, India
 
-Founder, [Teen Squad](https://www.teensquad.tech) · COO, [Hacktura](https://hacktura.in)
 
 <br>
 
