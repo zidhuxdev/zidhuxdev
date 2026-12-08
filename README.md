@@ -49,7 +49,6 @@ I'm a cybersecurity researcher, ethical hacker, and web/Android developer — re
 
 <div align="center">
 
-[zidhuxd.com](https://zidhuxd.com) · [blog](https://zidhuxd.com/blog/) · [contact](https://zidhuxd.com/contact/)
 
 <img src="cat.gif" width="100%" height="90%" alt="cat typing" />
 
