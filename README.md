@@ -29,10 +29,11 @@ Android RAT research framework, run from Telegram or the web.
 
 ### What I reach for
 
-`JavaScript` `TypeScript` `Kotlin` `Python` `C++` `Node.js` `Linux`
+<img src="assets/stack.svg" width="560" alt="JavaScript, TypeScript, Kotlin, Python, C++, Node.js, Linux">
 
 <br>
 
-<p>
-  <sub><i>“Real hackers hack people, not accounts.”</i></sub>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/quote-dark.svg">
+  <img src="assets/quote-light.svg" width="560" alt="“Real hackers hack people, not accounts.”">
+</picture>
