@@ -29,7 +29,7 @@ Android RAT research framework, run from Telegram or the web.
 
 ### What I reach for
 
-<img src="assets/stack.svg" width="560" alt="JavaScript, TypeScript, Kotlin, Python, C++, Node.js, Linux">
+<img src="assets/stack.svg" width="396" alt="JavaScript, TypeScript, Kotlin, Python, C++, Node.js, Linux">
 
 <br>
 
