@@ -1,5 +1,12 @@
 <br>
 
+<p align="center">
+  <a href="https://zidhuxd.com"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg">
+    <img src="assets/logo-light.svg" width="260" alt="ZidhuXD">
+  </picture></a>
+</p>
+
 <p>
   <picture>
     <source media="(max-width: 600px)" srcset="assets/intro-pocket.svg">
