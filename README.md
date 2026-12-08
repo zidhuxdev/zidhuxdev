@@ -29,12 +29,6 @@ Android RAT research framework, run from Telegram or the web.
 
 <br>
 
-### Hooked, live
-
-<img src="assets/hook.svg" width="420" alt="A terminal typing a Frida script that hooks getMood() so it returns curious">
-
-<br>
-
 ### What I reach for
 
 <img src="assets/stack.svg" width="396" alt="JavaScript, TypeScript, Kotlin, Python, C++, Node.js, Linux">
