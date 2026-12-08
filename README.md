@@ -43,7 +43,5 @@ A youth community for learning tech.
 <br>
 
 <p align="center">
-  <img src="cat.gif" width="360" alt="A cat typing">
-  <br>
   <sub><i>“Real hackers hack people, not accounts.”</i></sub>
 </p>
