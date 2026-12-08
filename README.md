@@ -3,7 +3,7 @@
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/intro-dark.svg">
-    <img src="assets/intro-light.svg" width="100%" alt="Hi, I’m Sidharth. I research security and build for the web and Android from Kerala, India. I like software that is small, fast and made for people. Most days I’m taking something apart or teaching with Teen Squad.">
+    <img src="assets/intro-light.svg" width="100%" alt="Hi, I’m Sidharth. I research security and build for the web and Android from Kerala, India. I like software that is small, fast and made for people. Most days I’m taking something apart. I love breaking into Android and hooking things.">
   </picture>
 </p>
 
