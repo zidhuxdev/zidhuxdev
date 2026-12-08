@@ -8,13 +8,7 @@
   </picture>
 </p>
 
-<p>
-  <a href="https://zidhuxd.com"><img src="assets/buttons/website.svg" height="40" alt="Website"></a>&nbsp;
-  <a href="https://linkedin.com/in/zidhuxd"><img src="assets/buttons/linkedin.svg" height="40" alt="LinkedIn"></a>&nbsp;
-  <a href="https://instagram.com/zidhuxd"><img src="assets/buttons/instagram.svg" height="40" alt="Instagram"></a>&nbsp;
-  <a href="https://t.me/zidhuxd"><img src="assets/buttons/telegram.svg" height="40" alt="Telegram"></a>&nbsp;
-  <a href="mailto:security@zidhuxd.com"><img src="assets/buttons/email.svg" height="40" alt="Email"></a>&nbsp;
-</p>
+<p><a href="https://zidhuxd.com"><picture><source media="(max-width: 600px)" srcset="assets/social/website-small.svg"><img src="assets/social/website.svg" width="24.9%" alt="Website"></picture></a><a href="https://instagram.com/zidhuxd"><picture><source media="(max-width: 600px)" srcset="assets/social/instagram-small.svg"><img src="assets/social/instagram.svg" width="24.9%" alt="Instagram"></picture></a><a href="https://t.me/zidhuxd"><picture><source media="(max-width: 600px)" srcset="assets/social/telegram-small.svg"><img src="assets/social/telegram.svg" width="24.9%" alt="Telegram"></picture></a><a href="mailto:security@zidhuxd.com"><picture><source media="(max-width: 600px)" srcset="assets/social/email-small.svg"><img src="assets/social/email.svg" width="24.9%" alt="Email"></picture></a></p>
 
 <br>
 
