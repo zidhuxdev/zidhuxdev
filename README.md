@@ -37,3 +37,7 @@ Android RAT research framework, run from Telegram or the web.
   <source media="(prefers-color-scheme: dark)" srcset="assets/quote-dark.svg">
   <img src="assets/quote-light.svg" width="560" alt="“Real hackers hack people, not accounts.”">
 </picture>
+
+<br>
+
+<img src="assets/shelf.svg" width="100%" alt="A scrolling bookshelf: Android internals, Frida field notes, Hooked, WhaleRAT, Media Licker and more">
