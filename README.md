@@ -17,7 +17,7 @@
 
 <p><a href="https://zidhuxd.com"><picture><source media="(max-width: 600px)" srcset="assets/social/website-small.svg"><img src="assets/social/website.svg" width="24.9%" alt="Website"></picture></a><a href="https://instagram.com/zidhuxd"><picture><source media="(max-width: 600px)" srcset="assets/social/instagram-small.svg"><img src="assets/social/instagram.svg" width="24.9%" alt="Instagram"></picture></a><a href="https://t.me/zidhuxd"><picture><source media="(max-width: 600px)" srcset="assets/social/telegram-small.svg"><img src="assets/social/telegram.svg" width="24.9%" alt="Telegram"></picture></a><a href="mailto:security@zidhuxd.com"><picture><source media="(max-width: 600px)" srcset="assets/social/email-small.svg"><img src="assets/social/email.svg" width="24.9%" alt="Email"></picture></a></p>
 
-<br>
+<img src="assets/tapes.svg" width="100%" alt="Breaking into Android, hooking things, taking it apart. Small and fast, made for people, from Kerala.">
 
 ### Things I’ve built
 
@@ -26,6 +26,12 @@ Android RAT research framework, run from Telegram or the web.
 
 <img src="assets/icons/bolt.svg" width="22" align="top" alt=""> **[Media Licker](https://github.com/zidhuxdev/Media-Licker)** · [try it](https://licker.zidhuxd.com)<br>
 4K video and MP3 downloader built on yt-dlp and FFmpeg.
+
+<br>
+
+### Hooked, live
+
+<img src="assets/hook.svg" width="100%" alt="A terminal typing a Frida script that hooks getMood() so it returns curious">
 
 <br>
 
