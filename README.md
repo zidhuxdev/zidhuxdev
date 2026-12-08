@@ -40,4 +40,4 @@ Android RAT research framework, run from Telegram or the web.
 
 <br>
 
-<img src="assets/shelf.svg" width="100%" alt="A scrolling bookshelf: Android internals, Frida field notes, Hooked, WhaleRAT, Media Licker and more">
+<img src="assets/bookshelf.svg" width="100%" alt="A scrolling bookshelf: Android internals, Frida field notes, Hooked, WhaleRAT, Media Licker and more">
