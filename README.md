@@ -17,7 +17,7 @@
 
 <p><a href="https://zidhuxd.com"><picture><source media="(max-width: 600px)" srcset="assets/social/website-small.svg"><img src="assets/social/website.svg" width="24.9%" alt="Website"></picture></a><a href="https://instagram.com/zidhuxd"><picture><source media="(max-width: 600px)" srcset="assets/social/instagram-small.svg"><img src="assets/social/instagram.svg" width="24.9%" alt="Instagram"></picture></a><a href="https://t.me/zidhuxd"><picture><source media="(max-width: 600px)" srcset="assets/social/telegram-small.svg"><img src="assets/social/telegram.svg" width="24.9%" alt="Telegram"></picture></a><a href="mailto:security@zidhuxd.com"><picture><source media="(max-width: 600px)" srcset="assets/social/email-small.svg"><img src="assets/social/email.svg" width="24.9%" alt="Email"></picture></a></p>
 
-<img src="assets/tapes.svg" width="100%" alt="Breaking into Android, hooking things, taking it apart. Small and fast, made for people, from Kerala.">
+<br>
 
 ### Things I’ve built
 
@@ -31,7 +31,7 @@ Android RAT research framework, run from Telegram or the web.
 
 ### Hooked, live
 
-<img src="assets/hook.svg" width="100%" alt="A terminal typing a Frida script that hooks getMood() so it returns curious">
+<img src="assets/hook.svg" width="420" alt="A terminal typing a Frida script that hooks getMood() so it returns curious">
 
 <br>
 
