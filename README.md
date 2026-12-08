@@ -1,55 +1,47 @@
-<div align="center">
+<br>
 
-# Sidharth S · zidhuxd
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/intro-mobile-dark.svg">
+    <source media="(max-width: 600px)" srcset="assets/intro-mobile-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/intro-dark.svg">
+    <img src="assets/intro-light.svg" width="830" alt="Hi, I’m Sidharth. I research security and build for the web and Android from Kerala, India. I like software that is small, fast and made for people. Most days I’m taking something apart or teaching with Teen Squad.">
+  </picture>
+</p>
 
-**Cybersecurity Researcher & Developer**
-Clean, lightweight, people-first digital experiences · Kerala, India
-
+<p align="center">
+  <a href="https://zidhuxd.com">zidhuxd.com</a>&emsp;
+  <a href="https://linkedin.com/in/zidhuxd">LinkedIn</a>&emsp;
+  <a href="https://instagram.com/zidhuxd">Instagram</a>&emsp;
+  <a href="https://www.teensquad.tech">Teen Squad</a>
+</p>
 
 <br>
 
-[![GitHub](https://img.shields.io/badge/GitHub-zidhuxdev-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/zidhuxdev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-zidhuxd-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/zidhuxd)
-[![Portfolio](https://img.shields.io/badge/Portfolio-zidhuxd.com-000000?style=flat-square&logo=vercel&logoColor=white)](https://zidhuxd.com)
+### Things I’ve built
 
-</div>
+<img src="assets/icons/phone.svg" width="22" align="top" alt=""> **[WhaleRAT](https://github.com/zidhuxdev/WhaleRAT)**<br>
+Android RAT research framework, run from Telegram or the web.
+
+<img src="assets/icons/bolt.svg" width="22" align="top" alt=""> **[Media Licker](https://github.com/zidhuxdev/Media-Licker)** · [try it](https://licker.zidhuxd.com)<br>
+4K video and MP3 downloader built on yt-dlp and FFmpeg.
+
+<img src="assets/icons/lens.svg" width="22" align="top" alt=""> **[Best Magisk Modules](https://github.com/zidhuxdev/Best-Magisk-Modules-2026)**<br>
+A reviewed list for rooted phones, with sources and conflict warnings.
+
+<img src="assets/icons/heart.svg" width="22" align="top" alt=""> **[KeyDrop](https://github.com/zidhuxdev/KeyDrop)** · [try it](https://keydrop-cyan.vercel.app)<br>
+A tiny web diary with your own URL.
 
 <br>
 
-> *"Real hackers hack people, not accounts."*
+### What I reach for
 
-I'm a cybersecurity researcher, ethical hacker, and web/Android developer — recognized as the youngest cybersecurity researcher in Kerala. Most of what I build lives in the browser: no heavy frameworks, just HTML, CSS, and JS done well.
+`JavaScript` `TypeScript` `Kotlin` `Python` `C++` `Node.js` `Linux`
 
-### Working on
-- Android internals & mobile threat research
-- `zidhuxd.com` — performance, PWA, motion
-- Teen Squad — youth tech education in Kerala
+<br>
 
-### Projects
-
-**[WhaleRAT](https://github.com/zidhuxdev/WhaleRAT)** — Android RAT/C2 research framework, Telegram + web control, 50K+ organic visitors
-**[KeyDrop](https://github.com/zidhuxdev/KeyDrop)** — minimal web diary with a personal URL
-**[Teen Squad](https://www.teensquad.tech)** — youth community platform
-
-### Stack
-
-![JS](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TS](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Kotlin](https://img.shields.io/badge/-Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![Node](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=zidhuxdev&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-
-</div>
-
----
-
-<div align="center">
-
-
-<img src="cat.gif" width="100%" height="90%" alt="cat typing" />
-
-</div>
+<p align="center">
+  <img src="cat.gif" width="360" alt="A cat typing">
+  <br>
+  <sub><i>“Real hackers hack people, not accounts.”</i></sub>
+</p>
